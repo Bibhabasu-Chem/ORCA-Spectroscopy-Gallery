@@ -1,0 +1,11 @@
+! RKS B3LYP def2-TZVP 
+! TightOpt Freq 
+
+%tddft
+  nroots 10
+  maxdim 50
+end
+
+* xyz 0 1
+ [Add coordinates of a simple molecule here, like Formaldehyde]
+*
